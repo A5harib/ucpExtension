@@ -1,0 +1,98 @@
+/* Styling for the new Assignments Dashboard injected onto the UCP Landing Page */
+#ucp-custom-submissions-container {
+    margin: 20px 24px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+    font-family: 'Roboto', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    border-top: 4px solid #003366; /* Match typical UCP blue */
+}
+
+#ucp-custom-submissions-container h2 {
+    color: #003366;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+    padding-bottom: 5px;
+}
+
+#ucp-custom-submissions-container .ucp-loading {
+    color: #666;
+    font-size: 14px;
+    padding: 10px 0;
+}
+
+table.ucp-submissions-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+table.ucp-submissions-table th, 
+table.ucp-submissions-table td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+table.ucp-submissions-table th {
+    background-color: #f5f5f5;
+    color: #444;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+table.ucp-submissions-table tr:hover {
+    background-color: #f9f9f9;
+}
+
+table.ucp-submissions-table a.ucp-sub-course-link {
+    color: #2196f3;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+table.ucp-submissions-table a.ucp-sub-course-link:hover {
+    text-decoration: underline;
+}
+
+.ucp-status-upload {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #003366;
+    color: white !important;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.ucp-status-upload:hover {
+    background-color: #002244;
+    text-decoration: none;
+}
+
+.ucp-no-submissions {
+    padding: 15px;
+    color: #155724;
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Badge for count */
+.ucp-badge {
+    background-color: #d32f2f;
+    color: white;
+    border-radius: 10px;
+    padding: 2px 6px;
+    font-size: 12px;
+    vertical-align: middle;
+    margin-left: 8px;
+    line-height: 14px;
+}

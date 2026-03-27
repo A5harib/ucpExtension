@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "UCP Submissions Dashboard",
+  "version": "1.0",
+  "description": "Show all submissions on the UCP Dashboard landing page.",
+  "host_permissions": [
+    "*://horizon.ucp.edu.pk/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://horizon.ucp.edu.pk/student/dashboard*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "permissions": []
+}
